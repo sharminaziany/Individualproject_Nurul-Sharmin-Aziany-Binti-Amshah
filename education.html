@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Sharmin Website</title>
+ 
+<body>
+<style>
+body{
+ background-image:url('bground.jpg');
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+ background-size:cover;
+}
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+h2, p {
+  margin: 10px;
+}
+.navbar {
+    background: rgba(255, 182, 193, 0.8);
+    padding: 5px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: darkred;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+.navbar ul li a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    background: #c8005f;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: #ff007f;
+}
+.skills-section {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.skills-title {
+    font-size: 1.5em;
+    color: #2d3748;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skill-item {
+    background: linear-gradient(135deg, Pink 0%, DeepPink 100%);
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.skill-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255,105,180,0.2);
+    border-color: Darkred;
+}
+
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeInUp 0.8s ease-out;
+}
+@keyframes fadeInUp {
+from {
+    opacity: 0;
+    transform: translateY(30px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+.header h1 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+    display: inline-block;
+}
+.intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: black;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    font-style: italic;
+}
+</style>
+</head>
+
+<nav class="navbar">
+<ul>
+   <li><a href="individual assignment.html"><b>HOME</b></a></li>
+   <li><a href="biodata.html"><b>ABOUT ME</b></a></li>
+   <li><a href="experience.html"><b>EXPERIENCE</b></a></li>
+   <li><a href="education.html"><b>EDUCATION</b></a></li>
+   <li><a href="family.html"><b>FAMILY</b></a></li>
+   <li><a href="gallery.html"><b>GALLERY</b></a></li>
+   <li><a href="hobby.html"><b>HOBBY</b></a></li>
+   <li><a href="video.html"><b>VIDEO</b></a></li>
+ </nav>   
+</ul> 
+
+<div class="container">
+    <div class="header">
+<h1><i> EDUCATION&#127891; </i></h1>
+<p class="intro-text">
+    My educational journey has formed a foundation of knowledge and skills that have helped me 
+    thrive in the fields I am involved in. 
+    The following is a summary of my academic background:
+</p>
+</div>
+
+<style>
+table, th, td {
+  border: 2px solid black;
+  border-collapse: collapse;
+}
+</style>
+
+<table style="
+  width: 70%;
+  margin: 20px auto;
+  border-collapse: collapse;
+">
+<tr>
+<td style="width: 40%; padding: 10px; text-align: center;">
+<a href="https://johor.uitm.edu.my/" target="_blank">
+    <img src="uitm.jpg"
+	style="width: 250px; height:auto; border-radius: 15px;">
+</td>
+   
+<td style="width: 60%; padding: 15px; font-size: 18px; line-height: 1.6;">
+   <p><b>UNIVERSITY</b></p>
+   <p> UiTM Johor, Campus Segamat</p>
+   <p> Diploma in Information Management</p>
+   <p> Received the Dean’s List award in Semester 4</p>
+   <p>2023-2026</p> <br> 
+<div class="skills-section">
+<p><b> SKILL &#128161;</b></p>
+<div class="skills-grid">
+    <div class="skill-item">&#128187; Microsoft Office (Word, Excel, PowerPoint)</div>
+    <div class="skill-item">&#128193; Manage Record</div>
+    <div class="skill-item">&#128195; Internet Research & Data Entry</div>
+    <div class="skill-item">&#128218; Cataloging & Classification</div>
+    <div class="skill-item">&#128187; Progamming (HTML, C++,)</div>
+    <div class="skill-item">&#128270; Research Methods</div>
+</div>
+</div>
+</td>
+</tr>
+
+<tr>
+<td style="width: 40%; padding: 10px; text-align: center;">
+    <img src="smk.jpg"
+	style="width: 120px; height:auto; border-radius: 15px;">
+</td>
+   
+<td style="width: 60%; padding: 15px; font-size: 18px; line-height: 1.6;">
+   <p> <b>SECONDARY SCHOOL </b></p>
+   <p> SMK Ayer Baloi</p>
+   <p>2018-2022</p> 
+</td>
+</tr>
+
+<tr>
+<td style="width: 40%; padding: 10px; text-align: center;">
+    <img src="sk.jpg"
+	style="width: 120px; height:auto; border-radius: 15px;">
+</td>
+   
+<td style="width: 60%; padding: 15px; font-size: 18px; line-height: 1.6;">
+   <p><b>PRIMARY SCHOOL</b></p>
+   <p> SK Api-Api</p>
+   <p>2012-2018</p> 
+</td>
+</tr>
+</table>
+
+
+</center>
+</body>
+</html>

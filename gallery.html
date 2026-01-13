@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Sharmin Website</title>
+ 
+<body>
+<style>
+body{
+ background-image:url('bground.jpg');
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+ background-size:cover;
+}
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+h2, p {
+  margin: 10px;
+}
+.navbar {
+    background: rgba(255, 182, 193, 0.8);
+    padding: 5px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: darkred;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+.navbar ul li a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    background: #c8005f;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+.navbar ul li a:hover {
+    color: #ff007f;
+}
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  width: 33.33%;
+  padding: 3px;
+  text-align: center;
+}
+
+.column img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 5px;
+}
+.column {
+  float: left;
+  width: 20%;
+  padding: 2px;
+  text-align: center;
+}
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+.column p {
+  font-size: 15px;
+  margin-top: 8px;
+  font-style: italic;
+  color: #6b2c2c;
+}
+.heading-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* jarak antara text & emoji */
+}
+.fancy-heading {
+    font-family: 'Pacifico', cursive;
+    font-size: 1em; 
+    background: linear-gradient(90deg, black, DarkRed, DarkRed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    text-align: center;
+    letter-spacing: 2px;
+}
+.fancy-emoji {
+  font-size: 1.5em; /* boleh adjust ikut saiz */
+}
+</style>
+</head>
+
+<nav class="navbar">
+<ul>
+  <li><a href="individual assignment.html"><b>HOME</b></a></li>
+  <li><a href="biodata.html"><b>ABOUT ME</b></a></li>
+  <li><a href="experience.html"><b>EXPERIENCE</b></a></li>
+  <li><a href="education.html"><b>EDUCATION</b></a></li>
+  <li><a href="family.html"><b>FAMILY</b></a></li>
+  <li><a href="gallery.html"><b>GALLERY</b></a></li>
+  <li><a href="hobby.html"><b>HOBBY</b></a></li>
+  <li><a href="video.html"><b>VIDEO</b></a></li> 
+</nav>  
+</ul> <br>
+
+<center>
+<h1 class="heading-wrap">
+  <span class="fancy-heading">WELCOME TO MY GALLERY!!</span>
+  <span class="fancy-emoji">📸</span>
+</h1>
+<p style="font-size:120%;"><i> <sup> Every image tells a story. </sup> Here is a glimpse into the moments <sub> I’ve captured </sub>, the <sub>places I’ve been </sub>, and the <sub>little things that inspired me </sub>along the way. &#128248; &#127775;</i></p><br>
+
+<div class="row">
+  <div class="column">
+    <img src="gallery.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;View of KLCC </b></p>
+  </div>
+
+<div class="row">
+  <div class="column">
+    <img src="gallery1.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Desaru Beach</b></p>
+  </div>
+  	
+<div class="row">
+  <div class="column">
+    <img src="gallery2.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Pulau Perhentian</b></p>
+  </div>
+ 
+ <div class="row">
+  <div class="column">
+    <img src="gallery3.jpg" alt="gallery" usemap="#videomap" width="350" height="250">
+	<p><b>&#128205;Takah Pengkoi, Bekok</b></p>
+  </div>
+ 
+ <div class="row">
+  <div class="column">
+    <img src="gallery4.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Downbridge Terengganu</b></p>
+  </div>
+  
+<div class="row">
+  <div class="column">
+    <img src="gallery5.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Cameron Highlands</b></p>
+  </div>
+
+<div class="row">
+  <div class="column">
+    <img src="gallery6.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Air Asia</b></p>
+  </div>
+
+<div class="row">
+  <div class="column">
+    <img src="gallery7.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Rumah Bidayuh, Sarawak</b></p>
+  </div>
+  
+<div class="row">
+  <div class="column">
+    <img src="gallery8.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Masjid Sendayan</b></p>
+  </div>
+
+<div class="row">
+  <div class="column">
+    <img src="gallery9.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Skyline Luge, Kuala Lumpur</b></p>
+  </div>
+  
+<div class="row">
+  <div class="column">
+    <img src="gallery10.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205; Lotus Desaru</b></p>
+  </div>
+ 
+<div class="row">
+  <div class="column">
+    <img src="gallery11.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Pantai Puteri, Melaka<b></p>
+  </div> 
+
+<div class="row">
+  <div class="column">
+    <img src="gallery12.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Waterfront Kuching</b></p>
+  </div> 
+  
+<div class="row">
+  <div class="column">
+    <img src="gallery13.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205; India Mosque Kuching</b></p>
+  </div> 
+ 
+ <div class="row">
+  <div class="column">
+    <img src="gallery14.jpg" alt="gallery" width="350" height="250">
+	<p><b>&#128205;Pantai Mersing</b></p>
+  </div> 
+  
+</div>
+
+</body>
+</html>

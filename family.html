@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Sharmin Website</title>
+ 
+<body>
+<style>
+body{
+ background-image:url('bground.jpg');
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+ background-size:cover;
+}
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+h2, p {
+  margin: 10px;
+}
+.navbar {
+    background: rgba(255, 182, 193, 0.8);
+    padding: 5px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: darkred;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+.navbar ul li a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    background: #c8005f;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: #ff007f;
+}
+.film-strip {
+    width: 90%;
+	margin: auto;
+    overflow: hidden;
+    background: DarkRed;
+    padding: 10px 0;
+    border-top: 3px solid #111;
+    border-bottom: 3px solid #111;
+	border-radius: 7px;
+}
+.film-track {
+    display: flex;
+    animation: slide 25s linear infinite;
+}
+.film-track img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    margin: 0 10px;
+    box-shadow: 0 0 4px white;
+}
+
+/* Animation */
+@keyframes slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+}
+.text-layer {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 35px;
+    font-weight: bold;
+	color: white;
+    letter-spacing: 4px;
+    pointer-events: none;
+}
+
+.film-wrapper {
+    position: relative;
+    margin-bottom: 30px;
+}
+.story-section {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    margin-top: 50px;
+    animation: slideUp 0.8s ease;
+}
+
+.story-section p {
+    font-size: 1.2em;
+    line-height: 2;
+    color: #333;
+    text-align: justify;
+    font-style: italic;
+}
+
+.story-section p::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    color: #8b0000;
+    float: left;
+    line-height: 1;
+    margin-right: 5px;
+}
+
+@keyframes slideUp {
+    from {
+    opacity: 0;
+    transform: translateY(30px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<nav class="navbar">
+<ul>
+  <li><a href="individual assignment.html"><b>HOME</b></a></li>
+  <li><a href="biodata.html"><b>ABOUT ME</b></a></li>
+  <li><a href="experience.html"><b>EXPERIENCE</b></a></li>
+  <li><a href="education.html"><b>EDUCATION</b></a></li>
+  <li><a href="family.html"><b>FAMILY</b></a></li>
+  <li><a href="gallery.html"><b>GALLERY</b></a></li>
+  <li><a href="hobby.html"><b>HOBBY</b></a></li> 
+  <li><a href="video.html"><b>VIDEO</b></a></li> 
+</nav>   
+</ul> <br>
+
+<center>
+<h1><i> MY FAMILY &#128106;</i></h1>
+<div class="quote-box">
+    <p style= " font-size:150%; color: Grey" <i><b>The Heart of Everything I Do ♡<i></b></p><br>
+</div>
+<div class="film-wrapper">
+    <div class="text-layer">MEMORIES WE</div>
+
+<div class="film-strip">
+<div class="film-track">
+    <img src="family.jpg">
+    <img src="family1.jpg">
+    <img src="family2.jpg">
+    <img src="family3.jpg">
+    <img src="family4.jpg">
+	<img src="family5.jpg">
+</div>
+   </div>
+</div>
+
+<div class="film-wrapper">
+    <div class="text-layer">MADE TOGETHER</div>
+	
+<div class="film-strip">
+    <div class="film-track">
+    <img src="family6.jpg">
+    <img src="family7.jpg">
+    <img src="family8.jpg">
+    <img src="family9.jpg">
+    <img src="family10.jpg">
+</div>
+    </div>
+</div>
+
+<span style='font-size:40px;'>&#129655;</span>
+
+<div class="story-section">
+<p style="text-align: center; line-height:1.40; font-size:120%; color:black;">
+  <i>This is photo of my big family. My family is the most important part of my life. They are not only my supporters, but also my daily source of happiness and inspiration.
+  I grew up in a loving enviroment, where they celebrated my every accomplishment and hardship.
+  My parents have always supported me in whatever decisions I make. 
+  I am grateful to have a family that is not only close but also understands me in the best way. 
+  Their warmth and support make me feel more confident to face life and pursue my dreams.</i></p>
+</div>
+    
+</p>
+</body>
+</html>

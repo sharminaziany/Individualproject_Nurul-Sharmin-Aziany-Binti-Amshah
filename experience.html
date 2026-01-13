@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Sharmin Website</title>
+ 
+<body>
+<style>
+body{
+ background-image:url('bground.jpg');
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+ background-size:cover;
+}
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffeef8 0%, #ffe4f1 50%, #ffd4ea 100%);
+    min-height: 100vh;
+    color: #2c1810;
+}
+.navbar {
+    background: rgba(255, 182, 193, 0.8);
+    padding: 5px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: darkred;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+.navbar ul li a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    background: #c8005f;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: #ff007f;
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeInUp 0.8s ease-out;
+}
+@keyframes fadeInUp {
+from {
+    opacity: 0;
+    transform: translateY(30px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+.header h1 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+    display: inline-block;
+}
+.intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: black;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    font-style: italic;
+}
+.experiences-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+.experience-card {
+    background: rgba(255,255,255,0.7);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 0.8s ease-out backwards;
+}
+.experience-card:nth-child(1) { animation-delay: 0.2s; }
+.experience-card:nth-child(2) { animation-delay: 0.4s; }
+.experience-card:nth-child(3) { animation-delay: 0.6s; }
+
+.experience-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+    transform: rotate(45deg);
+    transition: all 0.6s ease;
+}
+.experience-card:hover::before {
+    left: 100%;
+}
+.experience-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(255,107,153,0.3);
+    border-color: #ff9eb5;
+}
+.card-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.experience-card:hover .card-image {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card-title {
+    font-size: 1.4rem;
+    color: #d1487e;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.card-description {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: black;
+    text-align: justify;
+}
+@media (max-width: 768px) {
+.header h1 {
+font-size: 2.5rem;
+}
+.header h1::before,
+.header h1::after {
+    left: -40px;
+    right: -40px;
+}
+nav ul {
+    gap: 1rem;
+}
+nav a {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+}
+.intro-text {
+    font-size: 1rem;
+    padding: 1.5rem;
+}
+.experiences-grid {
+    grid-template-columns: 1fr;
+}
+}
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+.experience-card:hover {
+    animation: float 3s ease-in-out infinite;
+}
+    </style>
+</head>
+<body>
+<nav class="navbar">
+<ul>
+    <li><a href="individual assignment.html"><b>HOME</b></a></li>
+    <li><a href="biodata.html"><b>ABOUT ME</b></a></li>
+    <li><a href="experience.html"><b>EXPERIENCE</b></a></li>
+    <li><a href="education.html"><b>EDUCATION</b></a></li>
+    <li><a href="family.html"><b>FAMILY</b></a></li>
+    <li><a href="gallery.html"><b>GALLERY</b></a></li>
+    <li><a href="hobby.html"><b>HOBBY</b></a></li> 
+    <li><a href="video.html"><b>VIDEO</b></a></li> 
+</ul>
+</nav>
+
+<div class="container">
+<div class="header">
+<h1><i> MY EXPERIENCE &#127775; </i></h1>
+<p class="intro-text">
+    <i>Throughout my academic and activity journey, I have had the opportunity to participate in various experiences that have helped shape my professional skills and self-discipline. These experiences have not only improved my communication and task management skills, but also provided me with exposure to a real work environment and more challenging responsibilities.</i>
+</p>
+</div>
+
+<div class="experiences-grid">
+<div class="experience-card">
+<img src="intern.jpg" width='400' height='240'%3E%3Crect fill='%23ffb4c7' width='400' height='240'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-size='20' font-family='Arial'%3EIntern Photo%3C/text%3E%3C/svg%3E" alt="Intern at Pejabat Tanah Pontian" class="card-image">
+<h3 class="card-title">Intern at Pejabat Tanah Pontian</h3>
+<p class="card-description">
+    Completed a substantial training involving administrative tasks, documentation handling, and gaining insight into office operations and workflow management.
+</p>
+</div>
+
+<div class="experience-card">
+<img src="kawad.jpg" width='400' height='240'%3E%3Crect fill='%23ffa3b8' width='400' height='240'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-size='20' font-family='Arial'%3EIndependence Day%3C/text%3E%3C/svg%3E" alt="Independence Day" class="card-image">
+<h3 class="card-title">Independence Day</h3>
+<p class="card-description">
+    As part of my internship, I participated in the Johor Independence Day march (Kawad Kaki), representing Pejabat Tanah Pontian and gaining experience in formal ceremonial events.
+</p>
+</div>
+
+<div class="experience-card">
+<img src="meeting.jpg" width='400' height='240'%3E%3Crect fill='%23ff92a9' width='400' height='240'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-size='20' font-family='Arial'%3EProfessional Meeting%3C/text%3E%3C/svg%3E" alt="Professional Meeting Experience" class="card-image">
+<h3 class="card-title">Professional Meeting Experience</h3>
+<p class="card-description">
+    Participated in important meetings with boss and external clients, responsible for preparing and managing presentation slides, ensuring smooth and effective communication throughout the sessions.
+</p>
+</div>
+
+</body>
+</html>
+
